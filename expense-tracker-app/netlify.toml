@@ -1,0 +1,10 @@
+[[redirects]]
+  from = "/*"
+  to = "/expense-tracker-app.html"
+  status = 200
+
+[build]
+  publish = "."
+  
+[build.environment]
+  NODE_VERSION = "18"
